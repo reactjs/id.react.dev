@@ -17,7 +17,11 @@ TypeScript adalah cara populer untuk menambahkan definisi *type* ke basis kode J
 
 ## React Developer Tools {/*react-developer-tools*/}
 
+<<<<<<< HEAD
 React Developer Tools adalah pengaya browser (browser extension) yang dapat memeriksa komponen React, mengubah *props* dan *state*, serta mengidentifikasi masalah performa. Pelajari cara memasangnya [di sini](learn/react-developer-tools).
+=======
+React Developer Tools is a browser extension that can inspect React components, edit props and state, and identify performance problems. Learn how to install it [here](/learn/react-developer-tools).
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
 
 ## Kompiler React {/*react-compiler*/}
 
