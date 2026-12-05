@@ -2,12 +2,6 @@
 title: preloadModule
 ---
 
-<Canary>
-
-Fungsi `preloadModule` saat ini hanya tersedia di saluran Canary dan eksperimental React. Pelajari lebih lanjut tentang [saluran rilis React di sini](/community/versioning-policy#all-release-channels).
-
-</Canary>
-
 <Note>
 
 [Framework berbasis React](/learn/creating-a-react-app) sering kali sudah menangani pemuatan resource untuk Anda, jadi Anda mungkin tidak perlu memanggil API ini sendiri. Lihat dokumentasi framework Anda untuk detailnya.
@@ -56,6 +50,7 @@ Fungsi `preloadModule` memberikan petunjuk kepada browser agar mulai mengunduh m
   *  `crossOrigin`: string. [Kebijakan CORS](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin) yang digunakan. Nilai yang mungkin adalah `anonymous` dan `use-credentials`.
   *  `integrity`: string. Hash kriptografi dari modul, untuk [memverifikasi keasliannya](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity).
   *  `nonce`: string. [Nonce kriptografi](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) untuk mengizinkan modul saat menggunakan Content Security Policy yang ketat.
+  *  `fetchPriority`: string. Menyarankan [prioritas relatif](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/fetchpriority) untuk mengambil sumber daya. Nilai yang mungkin adalah `auto` (default), `high`, dan `low`.
 
 
 #### Return {/*returns*/}
