@@ -187,7 +187,7 @@ import {experimental_taintUniqueValue} from 'react';
 
 experimental_taintUniqueValue(
   'Jangan oper kata sandi token API ke klien. ' +
-    'Sebagai gantinya, lakukan semua fetch di server.'
+    'Sebagai gantinya, lakukan semua fetch di server.',
   process,
   process.env.API_PASSWORD
 );
