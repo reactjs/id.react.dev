@@ -1367,7 +1367,11 @@ Anda mungkin memiliki penyedia tanpa `value` di dalam pohon:
 
 Jika Anda lupa menentukan `value`, ini sama saja dengan mengoper `value={undefined}`.
 
+<<<<<<< HEAD
 Anda mungkin juga tidak sengaja menggunakan nama *prop* yang berbeda:
+=======
+You may have also used a different prop name by mistake:
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ```js {1,2}
 // 🚩 Doesn't work: prop should be called "value"
